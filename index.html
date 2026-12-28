@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithin Joy — Software Developer | .NET &amp; Azure</title>
+  <meta
+    name="description"
+    content="Portfolio of Nithin Joy, a Christchurch-based Software Developer with 5+ years of experience building scalable C#, .NET Core, and Azure cloud solutions."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nithin Joy Home">
+        <span class="brand-mark">NJ</span>
+        <span class="brand-text">Nithin Joy</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Featured Work</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Christchurch, NZ &middot; NZ Resident
+          </div>
+          <h1>Building scalable <span class="accent-text">.NET &amp; Azure</span> cloud software that lasts.</h1>
+          <p class="hero-lead">
+            I&rsquo;m <strong>Nithin Joy</strong>, a results-driven Software Developer with 5+ years of experience
+            delivering clean, maintainable C#, .NET Core, and cloud-native applications for large-scale public and
+            enterprise platforms.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Get in Touch
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#experience" class="btn btn-secondary">View Experience</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Career snapshot">
+          <div class="hero-card-header">
+            <span class="mono-label">SNAPSHOT</span>
+            <span class="badge badge-accent">Top Performer</span>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <span class="metric-value">5+</span>
+              <span class="metric-label">Years of experience</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">30%</span>
+              <span class="metric-label">Faster response times</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">NZ</span>
+              <span class="metric-label">City council cloud scale</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Industry certifications</span>
+            </div>
+          </div>
+          <div class="hero-card-footer">
+            <span class="mono-label">CORE STACK</span>
+            <div class="mini-tags">
+              <span>C#</span>
+              <span>.NET Core</span>
+              <span>Azure</span>
+              <span>SQL</span>
+              <span>ReactJS</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Achievements -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mono-label">ABOUT &amp; IMPACT</span>
+          <h2>Engineering with clarity, performance, and reliability</h2>
+          <p>
+            Proven track record across full-stack development, microservices architecture, and cloud migrations.
+            Recognized for delivering impactful solutions ahead of deadlines, collaborating across teams, and
+            mentoring junior developers.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3>Cloud Migration at Scale</h3>
+            <p>
+              Successfully migrated key city council services to Microsoft Azure, improving platform uptime,
+              resilience, and scalability across New Zealand.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Performance Optimization</h3>
+            <p>
+              Spearheaded performance initiatives that cut application response times by up to 30%, reducing
+              downtime and elevating the end-user experience.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Mentorship &amp; Code Quality</h3>
+            <p>
+              Trained and mentored junior developers with hands-on technical guidance, strengthening team
+              productivity and raising overall code quality.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mono-label">CORE SKILLS</span>
+          <h2>Technical toolkit</h2>
+          <p>Focused on the Microsoft .NET ecosystem, Azure cloud services, and modern API-driven delivery.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3>Languages &amp; Frameworks</h3>
+            <div class="tag-list">
+              <span>C#</span>
+              <span>.NET Core</span>
+              <span>ASP.NET MVC</span>
+              <span>Entity Framework</span>
+              <span>LINQ</span>
+              <span>Java</span>
+              <span>JavaScript</span>
+              <span>ReactJS</span>
+              <span>SQL</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Cloud &amp; DevOps</h3>
+            <div class="tag-list">
+              <span>Azure Functions</span>
+              <span>Azure SQL</span>
+              <span>Azure Storage</span>
+              <span>Azure DevOps</span>
+              <span>Git</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Methodologies &amp; Practices</h3>
+            <div class="tag-list">
+              <span>Agile / Scrum</span>
+              <span>REST API Design</span>
+              <span>Microservices Architecture</span>
+              <span>Unit Testing</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Tools &amp; Testing</h3>
+            <div class="tag-list">
+              <span>Visual Studio</span>
+              <span>POSTMAN</span>
+              <span>Swagger</span>
+              <span>GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mono-label">EXPERIENCE</span>
+          <h2>Where I&rsquo;ve built &amp; delivered</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Developer</h3>
+                  <p class="company">Datacom &middot; New Zealand</p>
+                </div>
+                <span class="date-pill">Oct 2021 &ndash; Present</span>
+              </div>
+              <p class="project-callout">
+                <strong>Project: Datascape</strong> &mdash; Cloud service widely used by city councils across New Zealand.
+              </p>
+              <ul class="bullet-list">
+                <li>Designed, developed, and maintained scalable software applications using C# and .NET technologies.</li>
+                <li>Delivered cloud-based solutions leveraging Azure Functions, Azure SQL Database, and Azure Storage.</li>
+                <li>Developed and deployed microservices and REST APIs using .NET Core.</li>
+                <li>Improved application performance, reducing response times by up to 30%.</li>
+                <li>Collaborated with cross-functional teams to ship high-quality features on schedule.</li>
+                <li>Mentored junior developers and provided technical guidance across the team.</li>
+                <li>Recognized as a <strong>Top Performer</strong> for consistently delivering impactful solutions ahead of deadlines.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Full Stack Developer</h3>
+                  <p class="company">CCS Technologies</p>
+                </div>
+                <span class="date-pill">Jan 2017 &ndash; Dec 2019</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Built and maintained end-to-end applications across front-end and back-end components.</li>
+                <li>Developed an Automated Bill Application to update billing records across multiple customer databases.</li>
+                <li>Tested and optimized applications to reduce latency and improve reliability.</li>
+                <li>Performed API testing with POSTMAN and produced clear API documentation using Swagger.</li>
+                <li>Provided technical analysis and hotfix support for critical client projects.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mono-label">FEATURED WORK</span>
+          <h2>Key systems &amp; engineering highlights</h2>
+          <p>Selected platforms from my professional experience. Select a card to view architecture and outcomes.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="badge">Cloud Platform</span>
+              <span class="mono-label">Datacom</span>
+            </div>
+            <h3>Datascape Council Cloud Service</h3>
+            <p>
+              Enterprise cloud platform powering digital services for city councils across New Zealand, engineered
+              with .NET Core microservices and Azure serverless infrastructure.
+            </p>
+            <div class="tag-list">
+              <span>C#</span>
+              <span>.NET Core</span>
+              <span>Azure Functions</span>
+              <span>Azure SQL</span>
+              <span>Azure Storage</span>
+            </div>
+            <button
+              type="button"
+              class="text-link project-detail-btn"
+              data-project="datascape"
+            >
+              View highlights &rarr;
+            </button>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="badge">Automation</span>
+              <span class="mono-label">CCS Technologies</span>
+            </div>
+            <h3>Automated Bill Application</h3>
+            <p>
+              Full-stack billing automation system designed to synchronize and update customer bills reliably across
+              multiple distributed databases with documented REST APIs.
+            </p>
+            <div class="tag-list">
+              <span>ASP.NET MVC</span>
+              <span>SQL</span>
+              <span>REST APIs</span>
+              <span>Swagger</span>
+              <span>POSTMAN</span>
+            </div>
+            <button
+              type="button"
+              class="text-link project-detail-btn"
+              data-project="billing"
+            >
+              View highlights &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="mono-label">CREDENTIALS</span>
+          <h2>Education &amp; certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="card reveal">
+            <h3>Education</h3>
+            <ul class="credential-list">
+              <li>
+                <span class="credential-title">Graduate Diploma in Information and Communication Technology</span>
+                <span class="credential-meta">NZQA Level 7</span>
+              </li>
+              <li>
+                <span class="credential-title">Bachelor of Technology in Electronics and Communications Engineering</span>
+                <span class="credential-meta">Undergraduate Engineering Degree</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Certifications</h3>
+            <ul class="credential-list">
+              <li>
+                <span class="credential-title">Azure Fundamentals (AZ-900)</span>
+                <span class="credential-meta">Microsoft</span>
+              </li>
+              <li>
+                <span class="credential-title">Microsoft Certified: ASP.NET Development</span>
+                <span class="credential-meta">Microsoft</span>
+              </li>
+              <li>
+                <span class="credential-title">Agile Project Management &ndash; Certified Practitioner</span>
+                <span class="credential-meta">AgilePM</span>
+              </li>
+              <li>
+                <span class="credential-title">Cisco Certified Network Associate (CCNA)</span>
+                <span class="credential-meta">Cisco</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="mono-label">GET IN TOUCH</span>
+            <h2>Let&rsquo;s build something dependable together.</h2>
+            <p>
+              Based in Christchurch, New Zealand with NZ Resident visa status. Feel free to reach out about
+              software engineering roles, cloud architecture work, or technical collaborations. References are
+              available upon request.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item card">
+                <div>
+                  <span class="mono-label">EMAIL</span>
+                  <a href="mailto:nithinjoy2020@gmail.com" class="contact-value">nithinjoy2020@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="nithinjoy2020@gmail.com" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item card">
+                <div>
+                  <span class="mono-label">PHONE</span>
+                  <a href="tel:+64224648131" class="contact-value">+64 22 464 8131</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+64 22 464 8131" aria-label="Copy phone number">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item card">
+                <div>
+                  <span class="mono-label">LOCATION &amp; VISA</span>
+                  <span class="contact-value">Christchurch, NZ &middot; NZ Resident</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form">
+            <h3>Send a quick message</h3>
+            <p class="form-note">Opens your default email client pre-filled with your message.</p>
+
+            <label for="sender-name">Your name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+
+            <label for="sender-email">Your email</label>
+            <input type="email" id="sender-email" name="email" placeholder="jane@company.co.nz" required />
+
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Hi Nithin, I&rsquo;d love to connect about..." required></textarea>
+
+            <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Nithin Joy &middot; Built in Christchurch, NZ</p>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modal-org"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <p id="modal-summary" class="modal-summary"></p>
+      <h4 class="modal-subheading">Key Contributions &amp; Outcomes</h4>
+      <ul id="modal-bullets" class="bullet-list"></ul>
+      <h4 class="modal-subheading">Technologies</h4>
+      <div id="modal-tags" class="tag-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
