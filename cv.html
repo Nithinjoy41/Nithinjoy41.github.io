@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithin Joy — CV / Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --paper: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #0369a1;
+      --accent-soft: #e0f2fe;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 1.25rem auto 0;
+      padding: 0 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .btn-back {
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .toolbar a:hover,
+    .toolbar button:hover {
+      transform: translateY(-1px);
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 1rem auto 2.5rem;
+      background: var(--paper);
+      padding: 2.75rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12);
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.4rem;
+    }
+
+    h1 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.2rem;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 0.7rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.15rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .contact-row a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 1.35rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.3rem;
+      margin: 0 0 0.7rem;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 0.38rem;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    .skills-grid strong {
+      color: var(--ink);
+    }
+
+    .role {
+      margin-bottom: 1.1rem;
+    }
+
+    .role:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .role-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .role-dates {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--subtle);
+    }
+
+    .role-project {
+      font-size: 0.88rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.45rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.28rem;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    ul strong {
+      color: var(--ink);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .item-list {
+      list-style: none;
+      padding: 0;
+      gap: 0.45rem;
+    }
+
+    .item-list li {
+      font-size: 0.91rem;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .item-list span {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--subtle);
+    }
+
+    @media (max-width: 680px) {
+      .sheet {
+        padding: 1.6rem 1.25rem;
+        margin: 0.75rem 0.75rem 2rem;
+      }
+
+      .two-col {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      @page {
+        margin: 14mm 15mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn-back">&larr; Back to Portfolio</a>
+    <button type="button" class="btn-print" onclick="window.print()">
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <h1>Nithin Joy</h1>
+      <p class="subtitle">Software Developer &middot; C#, .NET Core &amp; Microsoft Azure</p>
+      <div class="contact-row">
+        <a href="tel:+64224648131">+64 22 464 8131</a>
+        <span>&middot;</span>
+        <a href="mailto:nithinjoy2020@gmail.com">nithinjoy2020@gmail.com</a>
+        <span>&middot;</span>
+        <span>Christchurch, NZ</span>
+        <span>&middot;</span>
+        <span>Visa: NZ Resident</span>
+        <span>&middot;</span>
+        <a href="https://nithinjoy41.github.io">nithinjoy41.github.io</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Results-driven Software Developer with 5+ years of experience in C#, .NET, and cloud-based solutions on Azure.
+        Proven track record in delivering scalable, high-quality applications for large-scale projects. Recognized as a
+        top performer with consistent contributions to product success. Strong collaborator, problem-solver, and
+        advocate for clean, maintainable code.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Languages &amp; Frameworks:</strong> C#, .NET Core, ASP.NET MVC, Entity Framework, LINQ, Java, JavaScript, HTML, CSS, SQL, ReactJS</div>
+        <div><strong>Cloud &amp; DevOps:</strong> Azure Functions, Azure SQL, Azure Storage, Azure DevOps, Git</div>
+        <div><strong>Methodologies &amp; Practices:</strong> Agile/Scrum, REST API Design, Unit Testing, Microservices Architecture</div>
+        <div><strong>Tools &amp; Testing:</strong> POSTMAN, Swagger, Visual Studio, GitHub</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Developer &mdash; Datacom</span>
+          <span class="role-dates">October 2021 &ndash; Present</span>
+        </div>
+        <p class="role-project">Project: Datascape &mdash; Cloud service widely used by city councils across New Zealand.</p>
+        <ul>
+          <li>Designed, developed, and maintained software applications using C# and .NET technologies.</li>
+          <li>Delivered cloud-based solutions using Azure Functions, Azure SQL Database, and Azure Storage.</li>
+          <li>Developed and deployed microservices and APIs using .NET Core.</li>
+          <li>Collaborated with cross-functional teams to deliver high-quality features.</li>
+          <li>Mentored junior developers and provided technical guidance.</li>
+          <li>Improved application performance, reducing response times by up to 30%.</li>
+          <li>Recognized as a <strong>Top Performer</strong> for consistently delivering impactful solutions ahead of deadlines.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Full Stack Developer &mdash; CCS Technologies</span>
+          <span class="role-dates">January 2017 &ndash; December 2019</span>
+        </div>
+        <ul>
+          <li>Built and maintained applications for both front-end and back-end components.</li>
+          <li>Developed an Automated Bill Application to update bills from multiple customer databases.</li>
+          <li>Tested and optimized applications to reduce latency.</li>
+          <li>Performed API testing using POSTMAN and documented APIs with Swagger.</li>
+          <li>Provided technical analysis and hotfix support to critical client projects.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Achievements</h2>
+      <ul>
+        <li>Successfully migrated key council services to Azure, improving uptime and scalability.</li>
+        <li>Spearheaded performance optimization initiatives, reducing downtime and enhancing user experience.</li>
+        <li>Trained and mentored junior developers, improving team productivity and code quality.</li>
+      </ul>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>Education</h2>
+        <ul class="item-list">
+          <li>
+            Graduate Diploma in Information and Communication Technology
+            <span>NZQA Level 7</span>
+          </li>
+          <li>
+            Bachelor of Technology in Electronics and Communications Engineering
+            <span>Undergraduate Engineering Degree</span>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul class="item-list">
+          <li>Azure Fundamentals (AZ-900) <span>Microsoft</span></li>
+          <li>Microsoft Certified: ASP.NET Development <span>Microsoft</span></li>
+          <li>Agile Project Management &ndash; Certified Practitioner <span>AgilePM</span></li>
+          <li>Cisco Certified Network Associate (CCNA) <span>Cisco</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <section style="margin-top: 1.25rem;">
+      <h2>References</h2>
+      <p>Available upon request.</p>
+    </section>
+  </main>
+</body>
+</html>
